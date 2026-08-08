@@ -1,0 +1,92 @@
+[
+  {
+    "ID": 1,
+    "Category": "Projeto",
+    "Subcategory": "RAG",
+    "Description": "Pipeline demonstrativo de perguntas e respostas que recupera trechos relevantes de uma base de conhecimento antes de gerar a resposta.",
+    "Start_Date": "2024-01-01",
+    "End_Date": "2024-03-31",
+    "Location": "Remoto"
+  },
+  {
+    "ID": 2,
+    "Category": "Projeto",
+    "Subcategory": "Embeddings",
+    "Description": "Uso de Sentence Transformers para converter descrições textuais em vetores e permitir a comparação semântica entre perguntas e documentos.",
+    "Start_Date": "2024-02-01",
+    "End_Date": "2024-04-30",
+    "Location": "Remoto"
+  },
+  {
+    "ID": 3,
+    "Category": "Projeto",
+    "Subcategory": "FAISS",
+    "Description": "Criação de um índice vetorial com FAISS para buscar os itens mais próximos usando similaridade por produto interno.",
+    "Start_Date": "2024-03-01",
+    "End_Date": "2024-05-31",
+    "Location": "Remoto"
+  },
+  {
+    "ID": 4,
+    "Category": "Projeto",
+    "Subcategory": "Gemini",
+    "Description": "Integração com o Google Gemini para gerar respostas apoiadas por contexto recuperado e instruções explícitas de grounded generation.",
+    "Start_Date": "2024-04-01",
+    "End_Date": "2024-06-30",
+    "Location": "Remoto"
+  },
+  {
+    "ID": 5,
+    "Category": "Competência",
+    "Subcategory": "Python",
+    "Description": "Organização de dados, tratamento de exceções, carregamento de JSON e construção de funções reutilizáveis para experimentos de IA.",
+    "Start_Date": "2024-01-01",
+    "End_Date": "2024-12-31",
+    "Location": "Remoto"
+  },
+  {
+    "ID": 6,
+    "Category": "Competência",
+    "Subcategory": "Prompt Engineering",
+    "Description": "Estruturação de prompts com papel do sistema, pergunta do usuário, contexto recuperado e regra para sinalizar quando não há evidência suficiente.",
+    "Start_Date": "2024-05-01",
+    "End_Date": "2024-12-31",
+    "Location": "Remoto"
+  },
+  {
+    "ID": 7,
+    "Category": "Experimento",
+    "Subcategory": "Avaliação",
+    "Description": "Aplicação de threshold de similaridade para reduzir respostas baseadas em documentos pouco relacionados à pergunta.",
+    "Start_Date": "2024-06-01",
+    "End_Date": "2024-07-31",
+    "Location": "Remoto"
+  },
+  {
+    "ID": 8,
+    "Category": "Experimento",
+    "Subcategory": "Notebooks",
+    "Description": "Registro do processo de evolução em notebooks reproduzíveis, com etapas separadas para instalação, preparação, indexação e consulta.",
+    "Start_Date": "2024-07-01",
+    "End_Date": "2024-08-31",
+    "Location": "Remoto"
+  },
+  {
+    "ID": 9,
+    "Category": "Boas práticas",
+    "Subcategory": "Privacidade",
+    "Description": "Separação entre dados demonstrativos e dados reais, mantendo credenciais fora do Git e documentando limites de uso do protótipo.",
+    "Start_Date": "2024-08-01",
+    "End_Date": "2024-09-30",
+    "Location": "Remoto"
+  },
+  {
+    "ID": 10,
+    "Category": "Boas práticas",
+    "Subcategory": "Documentação",
+    "Description": "README orientado a portfólio com visão da arquitetura, instruções de execução, tecnologias usadas e próximos passos.",
+    "Start_Date": "2024-09-01",
+    "End_Date": "2024-10-31",
+    "Location": "Remoto"
+  }
+]

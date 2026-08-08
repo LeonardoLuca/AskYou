@@ -1,0 +1,17 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+
+# Artefatos de notebooks e Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Índices e artefatos gerados localmente
+*.faiss
+*.bin
+*.npy
+
+# Sistema operacional
+.DS_Store

@@ -1,0 +1,7 @@
+langchain
+langchain-google-genai
+sentence-transformers
+faiss-cpu
+torch
+google-colab
+numpy
